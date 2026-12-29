@@ -1,0 +1,4 @@
+/img/*
+  Cache-Control: public, max-age=86400
+/TLO.mp4
+  Cache-Control: public, max-age=86400
