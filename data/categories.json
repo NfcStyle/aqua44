@@ -1,0 +1,72 @@
+[
+ {
+  "slug": "kharatsynovi",
+  "title": "Харацинові",
+  "image": "/img/rozdily/harcinovy.jpeg",
+  "banner": "/img/rozdily/baner-harcinovy-6x1.webp",
+  "aliases": "харацинові тетра"
+ },
+ {
+  "slug": "koropovi-ta-rasbory",
+  "title": "Коропові",
+  "image": "/img/rozdily/koropovy.jpeg",
+  "banner": "/img/rozdily/baner-koropovy-6x1.webp",
+  "aliases": "коропові карпові"
+ },
+ {
+  "slug": "zoloti-rybky",
+  "title": "Золоті рибки",
+  "image": "/img/rozdily/zoloti.jpeg",
+  "banner": "/img/rozdily/baner-zoloti-6x1.webp",
+  "aliases": "золота рибка золотая рыбка"
+ },
+ {
+  "slug": "zhyvorodni",
+  "title": "Живородні",
+  "image": "/img/rozdily/jivorodni.jpeg",
+  "banner": "/img/rozdily/baner-jivorodni-6x1.webp",
+  "aliases": "живородні живородящие"
+ },
+ {
+  "slug": "labiryntovi",
+  "title": "Лабіринтові",
+  "image": "/img/rozdily/labirintovi.jpeg",
+  "banner": "/img/rozdily/baner-labirintovi-6x1.webp",
+  "aliases": "лабіринтові лабиринтовые"
+ },
+ {
+  "slug": "chystylnyky-somy-ta-v-iunovi",
+  "title": "Чистильники й соми",
+  "image": "/img/rozdily/chistilniki.jpeg",
+  "banner": "/img/rozdily/baner-chistilniki-6x1.webp",
+  "aliases": "чистильник чистильщик"
+ },
+ {
+  "slug": "tsykhlidy",
+  "title": "Цихліди",
+  "image": "/img/rozdily/cihlidi.jpeg",
+  "banner": "/img/rozdily/baner-cihlidi-6x1.webp",
+  "aliases": "цихліда цихліди цихлида цихлиды"
+ },
+ {
+  "slug": "raiduzhnytsi-ta-ekzotyka",
+  "title": "Райдужниці",
+  "image": "/img/rozdily/raiduzhnici.jpeg",
+  "banner": "/img/rozdily/baner-raiduzhnici-6x1.webp",
+  "aliases": "райдужниця радужница"
+ },
+ {
+  "slug": "amfibii-ta-bezkhrebetni",
+  "title": "Амфібії та равлики",
+  "image": "/img/rozdily/amfibii.jpeg",
+  "banner": "/img/rozdily/baner-amfibii-6x1.webp",
+  "aliases": "амфібії амфибии"
+ },
+ {
+  "slug": "akvariumni-roslyny-ta-vodorosti",
+  "title": "Рослини",
+  "image": "/img/rozdily/roslini.jpeg",
+  "banner": "/img/rozdily/baner-roslini-6x1.webp",
+  "aliases": "рослини растения водорості водоросли"
+ }
+]
